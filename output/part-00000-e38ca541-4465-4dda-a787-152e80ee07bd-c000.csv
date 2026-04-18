@@ -1,0 +1,7 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:36:40.005+07:00,Store_7538_La Verne,La Verne,CA,985680.0,Swipe Transaction,7538
+0,0,2025-08-23T22:36:40.005+07:00,Store_5912_La Verne,La Verne,CA,3175200.0000000005,Swipe Transaction,5912
+0,0,2025-08-23T22:36:40.005+07:00,Store_3684_Scottsdale,Scottsdale,AZ,2712000.0,Swipe Transaction,3684
+0,0,2025-08-23T22:36:40.005+07:00,Store_4900_West Jordan,West Jordan,UT,635520.0,Swipe Transaction,4900
+0,0,2025-08-23T22:36:40.005+07:00,Store_5813_West Jordan,West Jordan,UT,972000.0,Swipe Transaction,5813
+0,0,2025-08-23T22:36:40.005+07:00,Store_5912_West Jordan,West Jordan,UT,2425200.0,Swipe Transaction,5912

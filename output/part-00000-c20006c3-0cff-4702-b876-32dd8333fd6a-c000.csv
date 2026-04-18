@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:33:00.006+07:00,Store_4722_ONLINE,ONLINE,,3948480.0000000005,Online Transaction,4722
+0,0,2025-08-23T22:33:00.006+07:00,Store_5310_La Verne,La Verne,CA,1168080.0,Swipe Transaction,5310
+0,0,2025-08-23T22:33:00.006+07:00,Store_4829_Mira Loma,Mira Loma,CA,4320000.0,Swipe Transaction,4829
+0,0,2025-08-23T22:33:00.006+07:00,Store_5300_La Verne,La Verne,CA,3727200.0000000005,Swipe Transaction,5300
+0,0,2025-08-23T22:33:00.006+07:00,Store_3596_Oakland,Oakland,CA,3144000.0,Swipe Transaction,3596

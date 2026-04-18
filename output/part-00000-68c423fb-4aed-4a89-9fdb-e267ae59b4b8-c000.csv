@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:32:50.004+07:00,Store_5411_La Verne,La Verne,CA,3823200.0000000005,Swipe Transaction,5411
+0,0,2025-08-23T22:32:50.004+07:00,Store_4722_ONLINE,ONLINE,,2400000.0,Online Transaction,4722
+0,0,2025-08-23T22:32:50.004+07:00,Store_7538_Bakersfield,Bakersfield,CA,1375680.0,Swipe Transaction,7538
+0,0,2025-08-23T22:32:50.004+07:00,Store_5812_Bakersfield,Bakersfield,CA,1899840.0,Swipe Transaction,5812
+0,0,2025-08-23T22:32:50.004+07:00,Store_4722_ONLINE,ONLINE,,-2400000.0,Online Transaction,4722

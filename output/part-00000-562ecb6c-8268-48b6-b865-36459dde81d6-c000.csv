@@ -1,0 +1,3 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:30:00.005+07:00,Store_5499_Mount Laurel,Mount Laurel,NJ,-1200000.0,Swipe Transaction,5499
+0,0,2025-08-23T22:30:00.005+07:00,Store_5499_Mount Laurel,Mount Laurel,NJ,1163760.0,Swipe Transaction,5499

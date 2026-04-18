@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:37:00.004+07:00,Store_5541_West Jordan,West Jordan,UT,1473600.0,Swipe Transaction,5541
+0,0,2025-08-23T22:37:00.004+07:00,Store_5541_West Jordan,West Jordan,UT,-1344000.0,Swipe Transaction,5541
+0,0,2025-08-23T22:37:00.004+07:00,Store_5541_West Jordan,West Jordan,UT,1473600.0,Swipe Transaction,5541
+0,0,2025-08-23T22:37:00.004+07:00,Store_7349_ONLINE,ONLINE,,1126080.0,Online Transaction,7349
+0,0,2025-08-23T22:37:00.004+07:00,Store_5411_West Jordan,West Jordan,UT,3293519.9999999995,Swipe Transaction,5411

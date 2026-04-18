@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:35:40.005+07:00,Store_3387_Smithville,Smithville,TX,7104000.0,Swipe Transaction,3387
+0,0,2025-08-23T22:35:40.005+07:00,Store_5812_Austin,Austin,TX,1671840.0,Swipe Transaction,5812
+0,0,2025-08-23T22:35:40.005+07:00,Store_5411_Austin,Austin,TX,3148079.9999999995,Swipe Transaction,5411
+0,0,2025-08-23T22:35:40.005+07:00,Store_5912_Austin,Austin,TX,258000.0,Swipe Transaction,5912
+0,0,2025-08-23T22:35:40.005+07:00,Store_5812_Austin,Austin,TX,258959.99999999997,Swipe Transaction,5812

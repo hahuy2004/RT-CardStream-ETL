@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:33:10.011+07:00,Store_7538_Jefferson City,Jefferson City,MO,1401840.0,Swipe Transaction,7538
+0,0,2025-08-23T22:33:10.011+07:00,Store_5411_Jefferson City,Jefferson City,MO,348480.0,Swipe Transaction,5411
+0,0,2025-08-23T22:33:10.011+07:00,Store_3596_Oakland,Oakland,CA,-3144000.0,Swipe Transaction,3596
+0,0,2025-08-23T22:33:10.011+07:00,Store_3596_Oakland,Oakland,CA,2722560.0,Swipe Transaction,3596
+0,0,2025-08-23T22:33:10.011+07:00,Store_5942_Monterey Park,Monterey Park,CA,788640.0,Swipe Transaction,5942

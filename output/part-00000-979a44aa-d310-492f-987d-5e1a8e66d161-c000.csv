@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:34:20.005+07:00,Store_5411_Monterey Park,Monterey Park,CA,728160.0,Swipe Transaction,5411
+0,0,2025-08-23T22:34:20.005+07:00,Store_5411_La Verne,La Verne,CA,2245680.0,Swipe Transaction,5411
+0,0,2025-08-23T22:34:20.005+07:00,Store_5912_La Verne,La Verne,CA,913199.9999999999,Swipe Transaction,5912
+0,0,2025-08-23T22:34:20.005+07:00,Store_5912_La Verne,La Verne,CA,1000080.0,Swipe Transaction,5912
+0,0,2025-08-23T22:34:20.005+07:00,Store_5411_La Verne,La Verne,CA,1087200.0,Swipe Transaction,5411

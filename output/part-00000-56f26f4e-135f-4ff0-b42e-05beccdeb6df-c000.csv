@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:34:10.005+07:00,Store_5411_Monterey Park,Monterey Park,CA,175440.0,Swipe Transaction,5411
+0,0,2025-08-23T22:34:10.005+07:00,Store_3405_Lake Grove,Lake Grove,NY,5232000.0,Swipe Transaction,3405
+0,0,2025-08-23T22:34:10.005+07:00,Store_5300_La Verne,La Verne,CA,1374480.0,Swipe Transaction,5300
+0,0,2025-08-23T22:34:10.005+07:00,Store_3405_Lake Grove,Lake Grove,NY,-5232000.0,Swipe Transaction,3405
+0,0,2025-08-23T22:34:10.005+07:00,Store_3405_Lake Grove,Lake Grove,NY,3883680.0,Swipe Transaction,3405

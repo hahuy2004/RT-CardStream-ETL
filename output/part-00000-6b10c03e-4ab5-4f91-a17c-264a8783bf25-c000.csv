@@ -1,0 +1,5 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:30:40.006+07:00,Store_4814_Mira Loma,Mira Loma,CA,559680.0,Swipe Transaction,4814
+0,0,2025-08-23T22:30:40.006+07:00,Store_5814_La Verne,La Verne,CA,246719.99999999997,Swipe Transaction,5814
+0,0,2025-08-23T22:30:40.006+07:00,Store_4814_ONLINE,ONLINE,,4029359.9999999995,Online Transaction,4814
+0,0,2025-08-23T22:30:40.006+07:00,Store_5411_Monterey Park,Monterey Park,CA,2087280.0,Swipe Transaction,5411

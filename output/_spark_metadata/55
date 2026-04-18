@@ -1,0 +1,2 @@
+v1
+{"path":"hdfs://localhost:9000/transactions/output/part-00000-a6f66656-f0fa-4bb9-9840-48b729642b71-c000.csv","size":599,"isDir":false,"modificationTime":1755963540968,"blockReplication":1,"blockSize":134217728,"action":"add"}

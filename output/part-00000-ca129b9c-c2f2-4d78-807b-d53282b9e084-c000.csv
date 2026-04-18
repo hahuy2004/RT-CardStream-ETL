@@ -1,0 +1,6 @@
+User,Card,Transaction_TS,Merchant_Name,Merchant_City,Merchant_State,Amount_VND,Use_Chip,MCC
+0,0,2025-08-23T22:37:20.006+07:00,Store_5411_La Verne,La Verne,CA,2052480.0,Swipe Transaction,5411
+0,0,2025-08-23T22:37:20.006+07:00,Store_5411_Delray Beach,Delray Beach,FL,864480.0000000001,Swipe Transaction,5411
+0,0,2025-08-23T22:37:20.006+07:00,Store_5812_Delray Beach,Delray Beach,FL,1469760.0,Swipe Transaction,5812
+0,0,2025-08-23T22:37:20.006+07:00,Store_4814_Lake Worth,Lake Worth,FL,3609600.0,Swipe Transaction,4814
+0,0,2025-08-23T22:37:20.006+07:00,Store_5912_La Verne,La Verne,CA,960480.0000000001,Swipe Transaction,5912
